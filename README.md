@@ -1,8 +1,9 @@
-This is not a Screwloose or nullptr related project at all. this is a slightly updated V3 HN2:Template
+
 
 # Made in Unreal Engine 4.27
 
-© 2026 Jaythefrog & JacketDoesStuff. All Rights Reserved.
+© 2024 Jaythefrog. All Rights Re
+served.
 
 CREDIT IS REQUIRED IF PROJECT IS USED
 
