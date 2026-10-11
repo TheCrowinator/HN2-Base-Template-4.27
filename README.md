@@ -2,8 +2,7 @@
 
 # Made in Unreal Engine 4.27
 
-© 2024 Jaythefrog. All Rights Re
-served.
+© 2024 Jaythefrog. All Rights Reserved.
 
 CREDIT IS REQUIRED IF PROJECT IS USED
 
